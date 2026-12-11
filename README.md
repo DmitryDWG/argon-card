@@ -2,8 +2,6 @@
 
 Звуковая и сетевая карта для ПК-11/16К «Союз-Неон» и Неона NG: RP2350B, Ethernet W5500 и стерео-ЦАП PCM5102A. YM2149/AY, проигрывание MOD/STM/S3M/XM/IT/MIDI, General MIDI, звуковые эффекты, TCP/UDP, DNS и синхронизация времени.
 
-## Скачать и начать
-
 [Готовый комплект Argon 0.6](https://github.com/DmitryDWG/argon-card/releases/tag/v0.6) содержит прошивки, программы и документацию. Распакуйте ZIP и откройте `README.html`; интернет для чтения не требуется.
 
 ![](argon-card-assembled.jpg)
