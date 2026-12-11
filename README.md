@@ -6,6 +6,8 @@
 
 [Готовый комплект Argon 0.6](https://github.com/DmitryDWG/argon-card/releases/tag/v0.6) содержит прошивки, программы и документацию. Распакуйте ZIP и откройте `README.html`; интернет для чтения не требуется.
 
+![](argon-card-assembled.jpg)
+
 1. [Руководство](MANUAL.md): монтаж, возможности, прошивка, программы.
 2. [Открыть интерактивный BOM](https://dmitrydwg.github.io/argon-card/Argon_Card.html): перечень деталей, плата и схема прямо в браузере. Для работы без интернета откройте [локальный HTML](Argon_Card.html) из распакованного архива.
 3. [Обмен файлами](TRANSFER.md): ПК ↔ RT-11/FUZIX.
